@@ -1,0 +1,5 @@
+{
+    "api_url": "http://localhost:8010",
+    "selected_profile": "glpi",
+    "polling_interval_seconds": 5
+}
